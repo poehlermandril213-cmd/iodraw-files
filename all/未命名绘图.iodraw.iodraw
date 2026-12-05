@@ -8,7 +8,7 @@
           <mxGeometry x="290" y="50" width="260" height="40" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-0" value="第一章：国内外研究现状既有研究不足分析" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="290" y="140" width="260" height="50" as="geometry" />
+          <mxGeometry x="284" y="130" width="260" height="50" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zsZ8PEurxypJFs3d-ZJx-0" target="zsZ8PEurxypJFs3d-ZJx-0">
           <mxGeometry relative="1" as="geometry" />
@@ -51,6 +51,9 @@
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-20" value="以振动加速度、振动衰减率和辐射声功率评价减振降噪效果" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="530" y="860" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zsZ8PEurxypJFs3d-ZJx-21" value="根据" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="360" y="585" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
