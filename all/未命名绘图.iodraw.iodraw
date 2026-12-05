@@ -29,7 +29,7 @@
           <mxGeometry x="100" y="620" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-12" value="基本物理力学性能" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="274" y="390" width="156" height="80" as="geometry" />
+          <mxGeometry x="342" y="380" width="156" height="80" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-13" value="第四章不同减振降噪效果评估及选出最优的方法" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="356" y="760" width="116" height="60" as="geometry" />
@@ -53,7 +53,7 @@
           <mxGeometry x="530" y="860" width="130" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-21" value="根据" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="360" y="585" width="120" height="60" as="geometry" />
+          <mxGeometry x="360" y="620" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
