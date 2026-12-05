@@ -34,7 +34,7 @@
           <mxGeometry x="360" y="560" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-10" value="车轮、钢轨接头区模型建立" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="110" y="640" width="120" height="60" as="geometry" />
+          <mxGeometry x="110" y="670" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zsZ8PEurxypJFs3d-ZJx-12" target="zsZ8PEurxypJFs3d-ZJx-22">
           <mxGeometry relative="1" as="geometry" />
@@ -55,7 +55,7 @@
           <mxGeometry x="356" y="1030" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-16" value="&lt;strong&gt;普通接头、仅设减振夹板、不同类型的阻尼钢轨、将减振夹板和不同类型的阻尼钢轨两者联合设置&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="330" y="640" width="200" height="80" as="geometry" />
+          <mxGeometry x="325" y="660" width="200" height="80" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-18" value="以轮轨力峰值评价跨缝冲击；" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="160" y="930" width="130" height="60" as="geometry" />
@@ -67,7 +67,7 @@
           <mxGeometry x="590" y="900" width="130" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-21" value="根据" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="600" y="640" width="120" height="60" as="geometry" />
+          <mxGeometry x="610" y="660" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-22" value="探究钢轨接头区振动及不同减振降噪方法作用机理" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="198" y="450" width="140" height="60" as="geometry" />
