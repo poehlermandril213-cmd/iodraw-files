@@ -14,7 +14,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-6" value="谈论减振夹板及阻尼钢轨减振降噪作用效果" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="70" y="180" width="160" height="60" as="geometry" />
+          <mxGeometry x="20" y="110" width="160" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-7" value="第二章：" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="360" y="250" width="120" height="60" as="geometry" />
@@ -57,6 +57,9 @@
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-22" value="探究接头区振动及不同减振降噪方法作用机理" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="120" y="400" width="145" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zsZ8PEurxypJFs3d-ZJx-23" value="缺乏减振夹板和阻尼钢轨结合减振效果的研究" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="110" y="210" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
