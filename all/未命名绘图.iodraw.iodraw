@@ -36,6 +36,9 @@
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-10" value="车轮、钢轨接头区模型建立" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="100" y="620" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="zsZ8PEurxypJFs3d-ZJx-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zsZ8PEurxypJFs3d-ZJx-12" target="zsZ8PEurxypJFs3d-ZJx-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-12" value="基本物理力学性能" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="338" y="390" width="156" height="20" as="geometry" />
         </mxCell>
@@ -64,7 +67,7 @@
           <mxGeometry x="352" y="670" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-22" value="探究钢轨接头区振动及不同减振降噪方法作用机理" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="350" y="450" width="140" height="60" as="geometry" />
+          <mxGeometry x="198" y="450" width="140" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-23" value="缺乏减振夹板和阻尼钢轨结合减振效果的研究" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="185" y="220" width="140" height="60" as="geometry" />
