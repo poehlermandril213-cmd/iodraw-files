@@ -31,7 +31,7 @@
           <mxGeometry x="281" y="300" width="270" height="50" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-9" value="第三章Abaqus数值仿真模型验证" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="356" y="550" width="120" height="60" as="geometry" />
+          <mxGeometry x="356" y="560" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-10" value="车轮、钢轨接头区模型建立" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="90" y="670" width="120" height="60" as="geometry" />
@@ -52,7 +52,7 @@
           <mxGeometry x="476" y="450" width="190" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-15" value="查找现有规范" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="365" y="1000" width="120" height="60" as="geometry" />
+          <mxGeometry x="354" y="1000" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-16" value="&lt;strong&gt;普通接头、仅设减振夹板、不同类型的阻尼钢轨、将减振夹板和不同类型的阻尼钢轨两者联合设置&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="580" y="550" width="200" height="80" as="geometry" />
@@ -67,7 +67,7 @@
           <mxGeometry x="530" y="860" width="130" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-21" value="根据" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="352" y="670" width="120" height="60" as="geometry" />
+          <mxGeometry x="356" y="670" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-22" value="探究钢轨接头区振动及不同减振降噪方法作用机理" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="198" y="450" width="140" height="60" as="geometry" />
