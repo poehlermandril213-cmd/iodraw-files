@@ -29,7 +29,7 @@
           <mxGeometry x="120" y="630" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-11" value="计算辐射声功率及频谱、轮轨力峰值、轨端位移、夹板应力、振动加速度、振动衰减率和辐射声功率" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="390" y="650" width="230" height="60" as="geometry" />
+          <mxGeometry x="510" y="630" width="230" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-12" value="通过对现有减振降噪方法研究，将减振夹板和不同类型阻尼钢轨相结合，讨论减振夹板和不同类型阻尼钢轨结合减振降噪的效果" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="300" y="390" width="280" height="80" as="geometry" />
@@ -41,7 +41,7 @@
           <mxGeometry x="630" y="400" width="180" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-15" value="查找现有规范" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="342" y="1000" width="120" height="60" as="geometry" />
+          <mxGeometry x="365" y="1000" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-16" value="&lt;strong&gt;普通接头、仅设减振夹板、不同类型的阻尼钢轨、将减振夹板和不同类型的阻尼钢轨两者联合设置&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="20" y="390" width="200" height="80" as="geometry" />
