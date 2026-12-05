@@ -35,16 +35,19 @@
           <mxGeometry x="300" y="390" width="280" height="80" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-13" value="第四章不同减振降噪效果评估及选出最优的方法" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="344" y="860" width="116" height="60" as="geometry" />
+          <mxGeometry x="344" y="880" width="116" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-14" value="结合既有地铁线路资料，确定钢轨断面、轨缝宽度、减振接头夹板类型、扣件支撑及列车运行参数" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="630" y="400" width="180" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-15" value="查找现有规范" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="344" y="1010" width="120" height="60" as="geometry" />
+          <mxGeometry x="342" y="1000" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-16" value="&lt;strong&gt;普通接头、仅设减振夹板、不同类型的阻尼钢轨、将减振夹板和不同类型的阻尼钢轨两者联合设置&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="20" y="390" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zsZ8PEurxypJFs3d-ZJx-17" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="150" y="780" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
