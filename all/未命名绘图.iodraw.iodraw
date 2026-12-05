@@ -14,13 +14,13 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-6" value="谈论减振夹板及阻尼钢轨减振降噪作用效果" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="190" y="200" width="160" height="60" as="geometry" />
+          <mxGeometry x="70" y="180" width="160" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="zsZ8PEurxypJFs3d-ZJx-7" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="490" y="200" width="120" height="60" as="geometry" />
+        <mxCell id="zsZ8PEurxypJFs3d-ZJx-7" value="第二章：" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="390" y="220" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-8" value="第二章：接头区振动响应原理及减振降噪方法讨论" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="360" y="290" width="120" height="60" as="geometry" />
+          <mxGeometry x="640" y="280" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="zsZ8PEurxypJFs3d-ZJx-9" value="第三章Abaqus数值仿真模型验证" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="360" y="525" width="120" height="60" as="geometry" />
